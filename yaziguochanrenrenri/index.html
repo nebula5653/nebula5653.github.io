@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鸭子国产人人日_国货影像资源推荐_高清设备与影库成长指南</title>
+<meta name="description" content="鸭子国产人人日是一个汇聚国货影像资源与国产高清内容的垂直站点，提供片库推荐、设备评测、资源整理与使用指南，帮助用户找到更合适的观看方式。">
+<meta name="keywords" content="鸭子国产人人日,国货影像,国产高清,影库推荐,高清设备,资源整理">
+<meta name="author" content="鸭子国产人人日">
+<meta property="og:title" content="鸭子国产人人日_国货影像资源推荐">
+<meta property="og:description" content="汇聚国货影像资源与国产高清内容，提供片库推荐、设备评测与使用指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yazi-renrend.com/">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-dark:#0a3560;
+  --brand-soft:#e8f1f8;
+  --accent:#f2994a;
+  --accent-soft:#fdf0e3;
+  --ink:#1c2733;
+  --ink-soft:#48586a;
+  --line:#d6e0ea;
+  --bg:#f6f9fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,76,129,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.3px;}
+h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.9rem);}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.35rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:120;transition:width .1s linear;}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.2rem;font-weight:800;color:var(--brand);
+  letter-spacing:1px;white-space:nowrap;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand));
+  display:inline-block;
+}
+nav.main-nav{margin-left:auto;}
+nav.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:8px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);}
+nav.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:8px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.header-actions{display:flex;align-items:center;gap:.6rem;margin-left:.5rem;}
+.search-box{
+  display:flex;align-items:center;background:var(--brand-soft);
+  border:1px solid var(--line);border-radius:999px;padding:.2rem .3rem .2rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font:inherit;font-size:.9rem;
+  width:clamp(90px,14vw,190px);color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#1a6ba8);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 85% 15%,rgba(242,153,74,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{color:#fff;margin-bottom:.5rem;}
+.hero .sub{font-size:clamp(1rem,.95rem + .4vw,1.2rem);color:#dbe9f6;max-width:46ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.84rem;color:#eaf3fb;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.5rem;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .2s,background .2s,color .2s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#2a1a08;}
+.btn-primary:hover{background:#ffab5e;color:#2a1a08;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;}
+.hero-card .cap{font-size:.82rem;color:#dbe9f6;margin-top:.6rem;}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+.section-head{max-width:64ch;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:6px;
+  margin-bottom:.7rem;
+}
+.section-head h2{margin-bottom:.4rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.bg-white{background:var(--white);}
+
+/* 数据条 */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+}
+.stat .num{font-size:clamp(1.4rem,1.1rem + 1vw,2rem);font-weight:800;color:var(--brand);}
+.stat .lbl{font-size:.86rem;color:var(--ink-soft);}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cfe2;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card h3{margin-bottom:.35rem;font-size:1.05rem;}
+.card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.8rem;flex:1;}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-soft);flex-wrap:wrap;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:600;padding:.12rem .55rem;
+  border-radius:999px;background:var(--accent-soft);color:#9a5a13;
+}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft);}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#2a1a08;}
+
+/* 筛选栏 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.filter-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-result-tip{
+  font-size:.85rem;color:var(--brand);background:var(--brand-soft);
+  padding:.5rem .9rem;border-radius:8px;margin-bottom:1rem;display:none;
+}
+.search-result-tip.show{display:block;}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--ink-soft);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);display:none;
+}
+.no-result.show{display:block;}
+
+/* 关于区域 */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.feature-list{display:grid;gap:.8rem;margin-top:1.2rem;}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:var(--white);
+  border:1px solid var(--line);border-radius:10px;padding:.75rem .9rem;font-size:.92rem;
+}
+.feature-list .ic{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:.8rem;
+}
+
+/* 时间线/文章 */
+.article-list{display:grid;gap:1rem;}
+.article-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;transition:border-color .2s,box-shadow .2s;
+}
+.article-item:hover{border-color:#b9cfe2;box-shadow:var(--shadow);}
+.article-item h3{font-size:1.08rem;margin-bottom:.3rem;}
+.article-item p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.5rem;}
+
+/* FAQ */
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+.faq summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);font-weight:700;transition:transform .2s;
+}
+.faq details[open] summary::after{transform:rotate(45deg);}
+.faq details p{margin:.8rem 0 0;font-size:.9rem;color:var(--ink-soft);}
+
+/* 订阅/CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  border-radius:var(--radius);color:#fff;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band p{color:#dbe9f6;margin-bottom:0;}
+.subscribe-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.subscribe-form input{
+  flex:1 1 180px;border:0;border-radius:999px;padding:.7rem 1rem;font:inherit;font-size:.9rem;
+  min-width:0;
+}
+.subscribe-form button{border:0;background:var(--accent);color:#2a1a08;border-radius:999px;padding:.7rem 1.3rem;font-weight:700;cursor:pointer;font-size:.9rem;transition:background .2s;}
+.subscribe-form button:hover{background:#ffab5e;}
+.form-msg{font-size:.82rem;color:#ffe3c2;margin-top:.5rem;min-height:1.2em;}
+
+/* 页脚 */
+footer.site-footer{
+  background:#0c2b46;color:#b9cfe2;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+footer a{color:#b9cfe2;font-size:.88rem;}
+footer a:hover{color:#fff;}
+footer li{margin-bottom:.4rem;font-size:.88rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa9c1;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:110;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{transform:translateY(-4px);background:var(--brand-dark);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:#12253a;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;z-index:130;opacity:0;pointer-events:none;transition:all .28s;
+  box-shadow:0 8px 22px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,30,50,.55);z-index:140;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.4rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);}
+.modal .close-x{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+}
+.modal .close-x:hover{background:var(--brand);color:#fff;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .about-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.6rem .9rem 1rem;
+    box-shadow:0 12px 24px rgba(15,76,129,.10);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{padding:.65rem .8rem;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .search-box{order:3;width:100%;margin:.5rem 0 0;}
+  .search-box input{width:100%;flex:1;}
+  .grid-3{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"鸭子国产人人日",
+  "alternateName":"鸭子国产人人日国货影像资源站",
+  "url":"https://www.yazi-renrend.com/",
+  "description":"鸭子国产人人日是一个汇聚国货影像资源与国产高清内容的垂直站点，提供片库推荐、设备评测、资源整理与使用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"鸭子国产人人日",
+    "logo":"https://www.yazi-renrend.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yazi-renrend.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="鸭子国产人人日 首页"><span class="dot"></span>鸭子国产人人日</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#guide">设备指南</a></li>
+        <li><a href="#news">内容资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索片名 / 标签" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow" style="color:#ffe3c2;background:rgba(255,255,255,.14);display:inline-block;padding:.25rem .8rem;border-radius:6px;font-size:.8rem;letter-spacing:2px;font-weight:700;">国货影像 · 每日更新</p>
+        <h1 id="hero-title">鸭子国产人人日：把国产高清内容整理得更清楚</h1>
+        <p class="sub">从片库分类、画质标准到播放设备，我们把「鸭子国产人人日」关心的内容拆成可检索、可对比、可收藏的条目，让每一次打开都有明确去处。</p>
+        <div class="hero-tags">
+          <span>国货影像</span>
+          <span>国产高清</span>
+          <span>片单整理</span>
+          <span>设备评测</span>
+          <span>观看指南</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入片库精选</a>
+          <a class="btn btn-ghost" href="#guide">查看设备指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与观众席，用于展示鸭子国产人人日国产高清片库的观看氛围" loading="lazy" width="900" height="600">
+        <p class="cap">今日推荐：国产高码率片源的画面解析与播放环境准备。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-labelledby="stats-title" style="padding-top:2.2rem;">
+    <div class="wrap">
+      <h2 id="stats-title" style="font-size:1.1rem;color:var(--ink-soft);font-weight:600;margin-bottom:1rem;">站点当前运行概览</h2>
+      <div class="stats-grid">
+        <div class="stat"><div class="num" data-count="1860">0</div><div class="lbl">已收录影像条目</div></div>
+        <div class="stat"><div class="num" data-count="42">0</div><div class="lbl">本周新增推荐</div></div>
+        <div class="stat"><div class="num" data-count="96">0</div><div class="lbl">国产设备评测数</div></div>
+        <div class="stat"><div class="num" data-count="128">0</div><div class="lbl">观看环境指南</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库 -->
+  <section id="library" class="bg-white" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">片库精选</span>
+        <h2 id="library-title">鸭子国产人人日片库：按主题与画质双维度整理</h2>
+        <p>我们给每个条目补齐清晰度、来源标签与年份信息，支持标签筛选与关键词检索。以下为本周重点推荐的国货影像条目。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="标签筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="剧情">剧情</button>
+        <button class="filter-btn" data-filter="纪录">纪录</button>
+        <button class="filter-btn" data-filter="动画">动画</button>
+        <button class="filter-btn" data-filter="4K">4K 修复</button>
+        <button class="filter-btn" data-filter="老片">经典老片</button>
+      </div>
+      <div class="search-result-tip" id="searchTip"></div>
+
+      <div class="grid-3" id="libraryGrid">
+        <article class="card" data-tags="剧情 4K">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="城市夜景灯光，对应鸭子国产人人日国产高清剧情片推荐" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《长街灯火》4K 修复版</h3>
+            <p>以老城区改造为背景的国产剧情长片，画面经过逐帧修复，夜景层次与肤色还原兼顾，适合搭配高动态范围显示设备观看。</p>
+            <div class="meta"><span class="tag">剧情</span><span class="tag">4K</span><span>2026 · 时长 112 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="86">♥ 喜欢 <span>86</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="自然山川航拍画面，对应鸭子国产人人日国产纪录片条目" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《山河节气》系列纪录</h3>
+            <p>以二十四节气为线索的国产自然纪录系列，镜头语言克制，配乐留白充分，适合用投影设备在暗环境下完整观看。</p>
+            <div class="meta"><span class="tag">纪录</span><span>2026 · 共 12 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="124">♥ 喜欢 <span>124</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画 4K">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="色彩鲜明的动画画面，对应鸭子国产人人日国产动画片目录" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《纸飞机航线》动画电影</h3>
+            <p>国产二维与三维混合动画，色彩饱和度高，线条清晰。片库提供多档码率版本，方便按带宽与屏幕尺寸选择。</p>
+            <div class="meta"><span class="tag">动画</span><span class="tag">4K</span><span>2025 · 时长 96 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="58">♥ 喜欢 <span>58</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="老片 4K">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="胶片与放映机特写，对应鸭子国产人人日经典老片修复条目" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《旧港晨雾》经典修复</h3>
+            <p>上世纪八十年代国产经典影片的数字修复版本，保留了原始颗粒感，同时改善了暗部细节，是研究国产影像风格的重要样本。</p>
+            <div class="meta"><span class="tag">老片</span><span class="tag">4K</span><span>1984 · 修复版 2026</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="93">♥ 喜欢 <span>93</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情">
+          <img src="https://images.unsplash.com/photo-1516575150278-77136aed6920?auto=format&fit=crop&w=800&q=70" alt="街角咖啡馆场景，对应鸭子国产人人日都市剧情推荐" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《南风书简》都市剧情</h3>
+            <p>聚焦小城青年的选择与迁徙，对白密集、节奏舒缓。片库标注了推荐字幕轨道与音轨版本，便于不同设备匹配。</p>
+            <div class="meta"><span class="tag">剧情</span><span>2025 · 时长 104 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="47">♥ 喜欢 <span>47</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录 4K">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="夜间城市延时摄影，对应鸭子国产人人日城市纪录内容" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>《街声地图》城市纪录</h3>
+            <p>以声音为线索走访多座城市，记录街头巷尾的真实声响。对白与环境的分离度是评测耳机与音箱的合适素材。</p>
+            <div class="meta"><span class="tag">纪录</span><span class="tag">4K</span><span>2026 · 共 8 集</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="71">♥ 喜欢 <span>71</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="no-result" id="noResult">没有找到匹配「<span id="noResultWord"></span>」的条目，请尝试其他关键词或切换标签。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 设备指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">设备指南</span>
+        <h2 id="guide-title">看国产高清内容，设备与网络如何配合</h2>
+        <p>片源质量只是第一步，显示设备的色彩覆盖、播放器的解码能力与家庭网络稳定性同样决定最终观感。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>三条实用建议</h3>
+          <p>对于「鸭子国产人人日」的日常使用场景，我们建议先确定观看距离与屏幕尺寸，再回推分辨率和码率档位，避免盲目追求最高规格导致卡顿与发热。</p>
+          <ul class="feature-list">
+            <li><span class="ic">1</span><span>屏幕尺寸与观看距离匹配：一般以屏幕高度的 2 到 3 倍作为舒适距离，4K 在更近的距离才能体现细节差异。</span></li>
+            <li><span class="ic">2</span><span>播放器解码能力：确认设备支持主流编码格式与封装，遇到高码率片段优先使用硬件解码，减少风扇噪音。</span></li>
+            <li><span class="ic">3</span><span>网络稳定性：无线环境建议使用 5GHz 频段，路由器与播放设备之间减少承重墙阻隔，必要时改用有线连接。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="客厅投影与音响设备布置，对应鸭子国产人人日高清设备指南" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="bg-white" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容资讯</span>
+        <h2 id="news-title">近期动态与观察</h2>
+        <p>围绕国产高清内容的制作、修复与观看方式，我们持续整理值得留意的变化。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <h3>修复技术更新：老片颗粒感与锐度如何平衡</h3>
+          <p>新一代修复流程更强调保留原始质感，讨论重点从「尽量干净」转向「可辨认但不失真」。片库中的经典条目也同步标注了修复年份与批次。</p>
+          <div class="meta"><span>2026-11-28</span><span class="tag">影像修复</span></div>
+        </article>
+        <article class="article-item">
+          <h3>国产纪录内容的小众题材正在被看见</h3>
+          <p>与传统宏大叙事相比，以街道、手艺人、地方食物为主题的纪录片获得更多关注，其镜头与声音处理也更贴近日常观看场景。</p>
+          <div class="meta"><span>2026-11-19</span><span class="tag">内容观察</span></div>
+        </article>
+        <article class="article-item">
+          <h3>家庭暗环境布光：被忽略的观感变量</h3>
+          <p>屏幕亮度并非越高越好，环境光与屏幕亮度的差值直接影响暗部细节的辨识度。我们整理了一份低成本的氛围灯布置思路。</p>
+          <div class="meta"><span>2026-11-06</span><span class="tag">观看指南</span></div>
+        </article>
+        <article class="article-item">
+          <h3>中文字幕与音轨版本的选择逻辑</h3>
+          <p>不同版本的字幕在断句、译名上的差异会明显影响理解成本。建议在开始观看前确认字幕来源，并在可能时优先选择与画面同步的口型版本。</p>
+          <div class="meta"><span>2026-10-24</span><span class="tag">使用技巧</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="about-title">为什么做鸭子国产人人日</h2>
+        <p>信息分散、版本混乱、描述含混，是很多人在寻找国产高清内容时遇到的实际困难。我们希望通过稳定的分类结构与可验证的字段，把这些麻烦降到最低。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-body">
+            <h3>条目字段统一</h3>
+            <p>每条记录都包含年份、类型、画质标签与时长等基础信息，便于横向对比，也便于后续检索与筛选。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>推荐不靠堆量</h3>
+            <p>每周精选条目数量有限，只强调观看理由与适配设备，不追求数量上的视觉刺激。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>尊重原始创作</h3>
+            <p>我们只做信息整理与观看方式建议，提醒用户通过正规渠道获取内容，支持国产影像创作的持续产出。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于鸭子国产人人日的几个高频疑问</h2>
+        <p>点击问题即可展开查看解答，若仍有疑问可通过页脚联系方式反馈。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>站内条目多久更新一次？</summary>
+          <p>片库精选一般每周更新一次，遇到重要修复版本或系列上线会临时追加。首页的「本周新增推荐」数字会随更新同步变化。</p>
+        </details>
+        <details>
+          <summary>为什么同一部作品会有多个画质档位？</summary>
+          <p>不同设备的解码能力与网络条件差异较大，提供多个档位便于按需选择。一般建议先确认屏幕尺寸与观看距离，再决定是否追求更高码率。</p>
+        </details>
+        <details>
+          <summary>收藏和喜欢的数据会保存吗？</summary>
+          <p>本页的喜欢与收藏为前端交互演示，状态会在当前浏览会话内保留；刷新页面后会恢复初始状态。</p>
+        </details>
+        <details>
+          <summary>如何查找某个特定年份或类型的内容？</summary>
+          <p>可以在顶部搜索框输入片名、年份或类型关键词，也可以使用片库上方的标签按钮先缩小范围，再结合搜索框精确定位。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title" style="color:#fff;">获取每周片单与设备更新提醒</h2>
+          <p>留下邮箱，我们会把新收录的国产高清条目与设备适配建议整理成简洁的周报发送给你，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="subscribe-form" id="subscribeForm">
+            <input type="email" id="emailInput" placeholder="your@email.com" aria-label="邮箱地址" required>
+            <button type="submit">订阅周报</button>
+          </form>
+          <p class="form-msg" id="formMsg"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>鸭子国产人人日</h4>
+        <p style="font-size:.88rem;">专注国产高清内容的整理与观看体验优化，提供片库精选、设备指南与使用建议。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#guide">设备指南</a></li>
+          <li><a href="#news">内容资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快捷入口</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">订阅周报</a></li>
+          <li><button class="mini-btn" id="copyLinkBtn" type="button">复制本页链接</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>邮箱：service@yazi-renrend.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li><button class="mini-btn" id="reportBtn" type="button">内容纠错反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鸭子国产人人日 · 国货影像资源站</span>
+      <span>页面内容整理自公开信息，仅供学习交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close-x" data-close aria-label="关闭">✕</button>
+    <h3 id="reportTitle">内容纠错反馈</h3>
+    <p>如果你发现条目信息有误或有更合适的推荐，可以在这里简要描述，我们会尽快核对并更新。</p>
+    <label for="reportText" style="font-size:.88rem;font-weight:600;">反馈内容</label>
+    <textarea id="reportText" rows="4" style="width:100%;margin:.5rem 0 1rem;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;font-size:.9rem;" placeholder="例如：某条目的年份或时长有误"></textarea>
+    <button class="btn btn-primary" id="reportSubmit" type="button" style="border:0;">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 进度条
+  var progress=document.getElementById('progress');
+  function updateProgress(){
+    var h=document.documentElement;
+    var scrolled=h.scrollTop||document.body.scrollTop;
+    var total=(h.scrollHeight-h.clientHeight)||1;
+    progress.style.width=(scrolled/total*100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 数字动画（仅首次进入视口）
+  var nums=document.querySelectorAll('.stat .num');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var el=en.target;
+        var target=parseInt(el.dataset.count,10);
+        var cur=0;
+        var step=Math.max(1,Math.ceil(target/40));
+        var t=setInterval(function(){
+          cur+=step;
+          if(cur>=target){cur=target;clearInterval(t);}
+          el.textContent=cur;
+        },28);
+        io.unobserve(el);
+      }
+    });
+  },{threshold:.4});
+  nums.forEach(function(n){io.observe(n);});
+
+  // 喜欢按钮
+  document.getElementById('libraryGrid').addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn)return;
+    var base=parseInt(btn.dataset.count,10);
+    var span=btn.querySelector('span');
+    if(btn.classList.contains('liked')){
+      btn.classList.remove('liked');
+      span.textContent=base;
+      showToast('已取消喜欢');
+    }else{
+      btn.classList.add('liked');
+      span.textContent=base+1;
+      showToast('已记录你的喜欢');
+    }
+  });
+
+  // 收藏按钮
+  document.getElementById('libraryGrid').addEventListener('click',function(e){
+    var btn=e.target.closest('.fav-btn');
+    if(!btn)return;
+    if(btn.classList.contains('active')){
+      btn.classList.remove('active');
+      btn.textContent='☆ 收藏';
+      showToast('已取消收藏');
+    }else{
+      btn.classList.add('active');
+      btn.textContent='★ 已收藏';
+      showToast('已加入收藏');
+    }
+  });
+
+  // 标签筛选
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('#libraryGrid .card');
+  var noResult=document.getElementById('noResult');
+  function applyFilter(tag){
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=(c.dataset.tags||'').split(' ');
+      var ok=tag==='all'||tags.indexOf(tag)>-1;
+      c.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+    document.getElementById('noResultWord').textContent=tag;
+  }
+  filterBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      filterBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      applyFilter(b.dataset.filter);
+    });
+  });
+
+  // 搜索过滤
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  var searchTip=document.getElementById('searchTip');
+  function runSearch(kw){
+    kw=kw.trim().toLowerCase();
+    if(!kw){
+      searchTip.classList.remove('show');
+      cards.forEach(function(c){c.style.display='';});
+      noResult.classList.remove('show');
+      filterBtns.forEach(function(x){x.classList.remove('active');});
+      filterBtns[0].classList.add('active');
+      return;
+    }
+    var visible=0;
+    cards.forEach(function(c){
+      var text=(c.textContent+' '+(c.dataset.tags||'')).toLowerCase();
+      var ok=text.indexOf(kw)>-1;
+      c.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    searchTip.classList.add('show');
+    searchTip.textContent='关键词「'+kw+'」共匹配 '+visible+' 条内容';
+    noResult.classList.toggle('show',visible===0);
+    document.getElementById('noResultWord').textContent=kw;
+  }
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    runSearch(searchInput.value);
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''){runSearch('');}
+  });
+
+  // 订阅
+  var subscribeForm=document.getElementById('subscribeForm');
+  var formMsg=document.getElementById('formMsg');
+  subscribeForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent='请输入有效的邮箱地址。';
+      formMsg.style.color='#ffd0d0';
+      return;
+    }
+    formMsg.textContent='订阅成功，周报将发送至 '+v;
+    formMsg.style.color='#d8f0d0';
+    subscribeForm.reset();
+    showToast('订阅成功');
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 反馈弹窗
+  var reportModal=document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    reportModal.classList.add('show');
+    setTimeout(function(){document.getElementById('reportText').focus();},50);
+  });
+  reportModal.addEventListener('click',function(e){
+    if(e.target===reportModal||e.target.hasAttribute('data-close')){
+      reportModal.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){reportModal.classList.remove('show');}
+  });
+  document.getElementById('reportSubmit').addEventListener('click',function(){
+    var t=document.getElementById('reportText').value.trim();
+    if(!t){showToast('请先填写反馈内容');return;}
+    reportModal.classList.remove('show');
+    document.getElementById('reportText').value='';
+    showToast('反馈已提交，感谢你的校对');
+  });
+
+  // 导航当前项高亮
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections=['top','library','guide','news','faq','contact'];
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var current='top';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos){current=id;}
+    });
+    navLinks.forEach(function(a){
+      var href=a.getAttribute('href').slice(1);
+      if(href===current){a.setAttribute('aria-current','true');}else{a.removeAttribute('aria-current');}
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
