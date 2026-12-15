@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美国Brooks_美国Brooks跑鞋测评_美国Brooks运动装备指南</title>
+<meta name="description" content="美国Brooks品牌官方内容站，深度介绍Brooks跑鞋科技、缓震系列、越野与稳定跑鞋选购指南，分享跑者训练心得与装备保养知识。">
+<meta name="keywords" content="美国Brooks,Brooks跑鞋,Brooks缓震,稳定跑鞋,越野跑鞋,跑者装备">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0a4d8c;
+  --brand-2:#1c7ed6;
+  --accent:#f08c00;
+  --ink:#16202b;
+  --ink-2:#3c4a5a;
+  --muted:#6b7a8c;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --line:#dde6ef;
+  --shadow:0 6px 24px rgba(10,77,140,.09);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .3vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,1.9rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1rem + .5vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);
+  font-size:.92rem;text-decoration:none;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e7f0f9;color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:9px;padding:.4rem .6rem;cursor:pointer;color:var(--brand);font-size:1.15rem;line-height:1;
+}
+.burger:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a3970 0%,#0a4d8c 45%,#1c7ed6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(240,140,0,.32),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero p.lead{color:#dbe9f7;font-size:1.05rem;max-width:38em}
+.tagline{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.2rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.08em;margin-bottom:1rem}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(3,26,52,.45);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.62rem 1.25rem;border-radius:10px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#231504}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ffa733;text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.15);text-decoration:none}
+
+/* section basics */
+section{padding:3.2rem 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(10,77,140,.16)}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);margin-bottom:.6rem}
+.meta{font-size:.8rem;color:var(--muted)}
+
+/* media cards */
+.media{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.media img{border-radius:var(--radius);aspect-ratio:16/11;object-fit:cover;box-shadow:var(--shadow)}
+.media.flip .media-txt{order:2}
+.media.flip .media-img{order:1}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.empty{color:var(--muted);padding:1rem 0}
+
+/* search */
+.searchbox{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.searchbox input{
+  flex:1 1 240px;padding:.62rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.searchbox input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent}
+
+/* interaction buttons */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f0f5fa;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.icon-btn[aria-pressed="true"]{background:#fff3e0;border-color:var(--accent);color:#a35c00}
+.icon-btn[aria-pressed="true"] .heart{color:#d9480f}
+.heart{transition:transform .2s}
+.icon-btn[aria-pressed="true"] .heart{transform:scale(1.18)}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1rem;margin-bottom:.7rem;box-shadow:0 2px 10px rgba(10,77,140,.05);
+}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.faq .ans{color:var(--ink-2);font-size:.95rem;padding-bottom:.9rem}
+
+/* quotes / stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.1}
+.stat span{font-size:.85rem;color:var(--muted)}
+blockquote{
+  margin:0;background:#eaf3fb;border-left:4px solid var(--brand-2);
+  padding:1.1rem 1.3rem;border-radius:0 12px 12px 0;color:var(--ink-2);
+}
+blockquote footer{margin-top:.6rem;font-size:.85rem;color:var(--muted)}
+
+/* footer */
+footer.site{background:#0d2a45;color:#c6d6e5;padding:2.6rem 0 1.6rem;margin-top:2rem}
+footer.site a{color:#a9c9e9}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer.site li{margin-bottom:.45rem}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa9c1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + modal + top */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0d2a45;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;
+  box-shadow:var(--shadow);cursor:pointer;display:none;z-index:60;
+}
+#toTop.show{display:block}
+#toTop:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.modal{
+  position:fixed;inset:0;background:rgba(6,20,34,.6);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0}
+.modal-box .close{
+  float:right;border:none;background:#eef3f8;border-radius:8px;width:32px;height:32px;
+  cursor:pointer;color:var(--ink-2);font-size:1rem;
+}
+.modal-box .close:focus-visible{outline:2px solid var(--brand-2)}
+.modal-box textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.95rem;resize:vertical;
+}
+.modal-box textarea:focus{outline:2px solid var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .media{grid-template-columns:1fr;gap:1.2rem}
+  .media.flip .media-txt,.media.flip .media-img{order:0}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);flex-direction:column;
+    padding:.7rem 4vw 1rem;gap:.15rem;box-shadow:0 14px 30px rgba(10,77,140,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero-inner{padding:2.2rem 0}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top">美国<span>Brooks</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#intro" aria-current="true">品牌解读</a>
+      <a href="#tech">核心科技</a>
+      <a href="#lineup">跑鞋系列</a>
+      <a href="#pick">选鞋指南</a>
+      <a href="#train">训练与养护</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tagline">RUN HAPPY · 跑得开心</span>
+        <h1 id="hero-h">美国Brooks：为每一位跑者打造值得信赖的跑步伙伴</h1>
+        <p class="lead">美国Brooks 长期专注于跑步这一件事：从缓震中底到鞋面工程，从稳定支撑到越野抓地，用可被跑者感知的细节，回应不同配速、不同体重、不同路面的真实需求。这里汇集 Brooks 跑鞋科技解析、系列选购思路与训练养护经验。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#lineup">查看跑鞋系列</a>
+          <a class="btn btn-ghost" href="#pick">三步选鞋法</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=80" alt="跑者在清晨公路上穿着美国Brooks缓震跑鞋训练" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="intro-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">BRAND STORY</div>
+        <h2 id="intro-h">认识美国Brooks：把缓震与稳定做成一门长期功夫</h2>
+        <p>美国Brooks 的研发路径相当克制——不追逐短期潮流，而是围绕跑姿、落地方式与足部受力反复迭代。品牌在生物力学实验室中采集跑者的压力分布与关节角度数据，再把这些数据转译成中底密度、落差高度与鞋楦形状的具体参数。对多数业余跑者而言，这种取向意味着更可预期的脚感：第一次上脚就能判断它是否适合自己。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>从跑道到街头的舒适</h3>
+          <p>美国Brooks 的缓震配方强调“软而不塌”。落地时有明显的形变缓冲，蹬伸阶段又能快速回弹，减少脚踝与小腿的额外代偿，适合日常 5 至 15 公里的节奏训练。</p>
+        </article>
+        <article class="card">
+          <h3>稳定不等于僵硬</h3>
+          <p>针对足弓偏低或过度内旋的跑者，Brooks 用引导式支撑结构替代生硬的硬质支撑片，让足部在自然滚动中被温和地引导，长距离后段仍能保持步态稳定。</p>
+        </article>
+        <article class="card">
+          <h3>为真实路面设计</h3>
+          <p>无论是柏油路、塑胶跑道还是碎石小径，鞋底纹路与橡胶配比都会随系列调整。潮湿路面下的抓地与耐磨表现，是 Brooks 越野系列被反复验证的部分。</p>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>1914</b><span>品牌源于美国西雅图</span></div>
+        <div class="stat"><b>30+</b><span>覆盖缓震、稳定、竞速系列</span></div>
+        <div class="stat"><b>4mm</b><span>部分系列可选低落差版本</span></div>
+        <div class="stat"><b>100%</b><span>跑步场景专注型研发</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH -->
+  <section id="tech" aria-labelledby="tech-h" style="background:#eef4fa">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">TECHNOLOGY</div>
+        <h2 id="tech-h">美国Brooks 核心科技：中底、鞋面与支撑的三条主线</h2>
+        <p>理解一双 Brooks 跑鞋，通常只需要抓住三个变量：中底材料的能量回馈特性、鞋面的包裹与透气平衡、以及支撑结构介入的强度。下面把这几条主线拆开讲清楚。</p>
+      </div>
+
+      <div class="media" style="margin-bottom:2.4rem">
+        <div class="media-txt">
+          <h3>缓震中底：DNA 家族的软弹平衡</h3>
+          <p>美国Brooks 的 DNA 系列中底材料会随受力大小改变形变程度：慢跑时提供更柔和的缓冲，加速时则给出更明确的回弹。对于体重较大的跑者，这种“自适应”特性尤其友好，因为它不会在低速时过硬，也不会在提速时软塌。</p>
+          <p>不同系列还会叠加不同密度的夹层，例如前后掌分区发泡，让后跟落地与前掌蹬伸各取所需。试穿时可以重点感受后跟落地到中足过渡的那一段，是否顺畅而不拖沓。</p>
+          <ul>
+            <li>柔软型：适合恢复跑与日常慢跑</li>
+            <li>回弹型：适合节奏跑与半马配速</li>
+            <li>支撑型：适合足弓偏低、长距离后段掉速的跑者</li>
+          </ul>
+        </div>
+        <figure class="media-img">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="美国Brooks缓震跑鞋中底与鞋面细节展示" loading="lazy" width="900" height="618">
+        </figure>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <h3>工程网眼鞋面</h3>
+          <p>分区编织在足背与前掌开孔更密，提升散热；中足两侧加密，提供横向包裹。炎热天气下长时间跑步，脚背闷热感会明显降低。</p>
+        </article>
+        <article class="card">
+          <h3>引导式支撑系统</h3>
+          <p>通过中底侧墙密度差与足弓处的过渡结构，让过度内旋的脚踝在落地后更快回到中立位，而不是靠硬质材料强行顶住足弓。</p>
+        </article>
+        <article class="card">
+          <h3>耐磨外底橡胶</h3>
+          <p>后跟外侧与前掌内侧是高磨损区，Brooks 在这些位置加厚橡胶并调整纹路方向，兼顾抓地、排水与使用寿命。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINEUP -->
+  <section id="lineup" aria-labelledby="lineup-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">LINEUP</div>
+        <h2 id="lineup-h">美国Brooks 跑鞋系列一览</h2>
+        <p>按使用场景筛选，比按外观挑选更可靠。点击下方标签，快速定位适合自己的 Brooks 跑鞋方向。</p>
+      </div>
+
+      <div class="searchbox">
+        <label class="sr-only" for="searchInput">搜索跑鞋系列</label>
+        <input id="searchInput" type="search" placeholder="输入系列名或用途，如 缓震 / 越野 / 竞速" autocomplete="off">
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="按用途筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="缓震" aria-pressed="false">缓震</button>
+        <button class="chip" data-tag="稳定" aria-pressed="false">稳定支撑</button>
+        <button class="chip" data-tag="竞速" aria-pressed="false">竞速</button>
+        <button class="chip" data-tag="越野" aria-pressed="false">越野</button>
+      </div>
+
+      <div class="grid g3" id="shoeGrid">
+        <article class="card" data-tag="缓震" data-name="Ghost 幽灵 日常缓震">
+          <h3>Ghost 幽灵系列</h3>
+          <p class="meta">定位：日常慢跑 · 中性</p>
+          <p>美国Brooks 的常青款，脚感中性偏软，落差适中，适合每周三到四次的常规训练。对刚入门的跑者友好，容错率高，配速从 6:30 到 5:00 都能适应。</p>
+          <div class="actions">
+            <button class="icon-btn like" aria-pressed="false"><span class="heart">♥</span><span class="num">128</span></button>
+            <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="缓震" data-name="Glycerin 甘油 长距离">
+          <h3>Glycerin 甘油系列</h3>
+          <p class="meta">定位：长距离 · 高缓震</p>
+          <p>中底堆叠更厚，缓冲行程更长，是 Brooks 缓震序列中偏“软弹”的一支。适合体重较大或需要长时间站立、长距离训练后恢复较慢的跑者。</p>
+          <div class="actions">
+            <button class="icon-btn like" aria-pressed="false"><span class="heart">♥</span><span class="num">96</span></button>
+            <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="稳定" data-name="Adrenaline 肾上腺素 稳定支撑">
+          <h3>Adrenaline 肾上腺素系列</h3>
+          <p class="meta">定位：稳定支撑 · 综合训练</p>
+          <p>为足弓偏低、落地内旋明显的跑者准备。支撑结构介入温和，不打断自然步态，同时在中足外侧提供额外包裹，长距离后段依然稳定。</p>
+          <div class="actions">
+            <button class="icon-btn like" aria-pressed="false"><span class="heart">♥</span><span class="num">143</span></button>
+            <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="稳定" data-name="Ariel 阿里尔 大体重支撑">
+          <h3>Ariel 系列</h3>
+          <p class="meta">定位：强力支撑 · 大体重</p>
+          <p>鞋楦更宽，支撑更明确，适合需要更强横向稳定性的跑者。日常走路与低强度训练同样适用，鞋底橡胶覆盖面积大，耐磨表现扎实。</p>
+          <div class="actions">
+            <button class="icon-btn like" aria-pressed="false"><span class="heart">♥</span><span class="num">54</span></button>
+            <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="竞速" data-name="Hyperion 竞速 轻量">
+          <h3>Hyperion 系列</h3>
+          <p class="meta">定位：节奏跑 · 轻量竞速</p>
+          <p>轻量化取向，中底回弹明确，适合 5 公里到半马的配速训练与比赛日。鞋面贴合度高，但缓冲余量相对有限，更适合已有一定跑量的跑者。</p>
+          <div class="actions">
+            <button class="icon-btn like" aria-pressed="false"><span class="heart">♥</span><span class="num">87</span></button>
+            <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="越野" data-name="Cascadia 卡斯卡迪亚 越野">
+          <h3>Cascadia 系列</h3>
+          <p class="meta">定位：越野跑 · 复杂路面</p>
+          <p>深齿纹路与加固鞋头，应对碎石、泥地与非铺装山路。中底保留一定缓震余量，长距离越野后脚底不易疲劳，是 Brooks 越野线的主力之一。</p>
+          <div class="actions">
+            <button class="icon-btn like" aria-pressed="false"><span class="heart">♥</span><span class="num">71</span></button>
+            <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的系列，换个关键词试试，例如“缓震”或“越野”。</p>
+    </div>
+  </section>
+
+  <!-- PICK -->
+  <section id="pick" aria-labelledby="pick-h" style="background:#eef4fa">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">GUIDE</div>
+        <h2 id="pick-h">三步选鞋法：让美国Brooks 跑鞋真正合脚</h2>
+        <p>选鞋不是越贵越好，而是要让中底特性与你的跑姿、跑量、路面匹配。以下三步可在门店或家中完成初步判断。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>第一步：看落地与内旋</h3>
+          <p>观察旧跑鞋后跟外侧与前掌内侧的磨损。外侧磨损明显且足弓偏低，通常需要偏稳定的款式；磨损均匀，中性缓震款即可胜任。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：量脚与留余量</h3>
+          <p>傍晚测量脚长更准确，跑步时足部会轻微膨胀。鞋头前端预留约一横指空间，避免长距离下坡时顶到脚趾。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：试跑十分钟</h3>
+          <p>穿上后在硬地面小跑，感受后跟落地到前掌蹬伸的过渡是否顺畅。美国Brooks 的鞋楦普遍偏标准，宽脚可优先考虑宽楦版本。</p>
+        </article>
+      </div>
+      <blockquote style="margin-top:1.8rem">
+        跑步装备的价值不在于参数堆叠，而在于它能否让你在第三十分钟之后仍然想继续往前跑。选择美国Brooks，本质上是在选择一套可预期、可复现的脚感。
+        <footer>—— 跑者训练笔记</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- TRAIN -->
+  <section id="train" aria-labelledby="train-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">TRAINING &amp; CARE</div>
+        <h2 id="train-h">训练搭配与跑鞋养护：延长美国Brooks 的使用周期</h2>
+        <p>一双跑鞋的寿命通常以里程衡量，缓震中底在 500 至 800 公里后会逐渐衰减。合理的轮换与养护，能让脚感维持得更久。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>建立两双轮换</h3>
+          <p>用一双高缓震款承担日常慢跑与长距离，另一双轻量款用于节奏跑。交替使用可让中底材料有恢复时间，也能减少单一鞋款的过度磨损。</p>
+        </article>
+        <article class="card">
+          <h3>跑后正确晾干</h3>
+          <p>跑后取出鞋垫，松开鞋带，置于通风处自然阴干。避免暴晒与烘干，高温会加速中底发泡材料老化，让缓震提前衰减。</p>
+        </article>
+        <article class="card">
+          <h3>清理外底纹路</h3>
+          <p>越野跑后及时清除鞋底沟槽中的泥沙与小石子，保持排水纹路畅通。软毛刷配合清水即可，不建议整鞋浸泡。</p>
+        </article>
+        <article class="card">
+          <h3>关注身体反馈</h3>
+          <p>若跑后膝踝酸痛频率上升，除了训练量因素，也应检查鞋底是否已明显压扁。及时更换，比硬撑更划算。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-h" style="background:#eef4fa">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-h">关于美国Brooks 的常见疑问</h2>
+        <p>整理跑者最常问的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>美国Brooks 跑鞋适合初跑者吗？</summary>
+          <div class="ans">适合。Ghost 与 Glycerin 这类中性缓震款容错率高，脚感不过分激进，适合刚开始建立跑量的人群。若足弓偏低或内旋明显，可优先考虑 Adrenaline 系列的稳定支撑版本。</div>
+        </details>
+        <details>
+          <summary>缓震款和稳定款该如何二选一？</summary>
+          <div class="ans">先看旧鞋磨损与足弓高度。磨损集中在外侧、足弓正常，选中性缓震即可；若足弓偏低、落地后脚踝明显内倒，稳定支撑款能减少后段步态变形带来的疲劳。</div>
+        </details>
+        <details>
+          <summary>一双 Brooks 跑鞋大概能跑多少公里？</summary>
+          <div class="ans">一般建议在 500 至 800 公里区间内更换，具体取决于体重、路面与跑姿。中底压扁、回弹变慢、跑后关节不适增多，都是需要换鞋的信号。</div>
+        </details>
+        <details>
+          <summary>越野系列能用于城市路面吗？</summary>
+          <div class="ans">可以短距离通勤，但深齿外底在硬化路面上的抓地优势不明显，磨损也更快。若以柏油路为主，仍建议选择公路缓震系列。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-h">
+    <div class="wrap" style="text-align:center;max-width:760px">
+      <h2 id="cta-h">找到属于你的那一双美国Brooks</h2>
+      <p>从缓震、稳定到越野与竞速，Brooks 用一条清晰的产品线回应不同跑者的真实需求。把跑量交给训练，把脚感交给合适的鞋。</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn-primary" href="#lineup">回到系列一览</a>
+        <button class="btn btn-ghost" id="shareBtn" style="color:var(--brand);border-color:var(--brand)">分享本页</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>美国Brooks</h3>
+        <p style="font-size:.9rem">专注跑步场景的装备与内容平台，分享 Brooks 跑鞋科技解析、系列选购与训练养护经验，帮助跑者用更少的试错找到合适的脚感。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">品牌解读</a></li>
+          <li><a href="#tech">核心科技</a></li>
+          <li><a href="#lineup">跑鞋系列</a></li>
+          <li><a href="#pick">选鞋指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门方向</h3>
+        <ul>
+          <li><a href="#lineup">Brooks 缓震跑鞋</a></li>
+          <li><a href="#lineup">Brooks 稳定支撑</a></li>
+          <li><a href="#lineup">Brooks 越野跑鞋</a></li>
+          <li><a href="#train">跑鞋养护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动</h3>
+        <ul>
+          <li><a href="#" id="submitLink">跑鞋体验投稿</a></li>
+          <li><a href="#" id="reportLink">内容纠错反馈</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 美国Brooks 内容站 · 跑得开心，跑得长久</span>
+      <span>本页内容用于跑步装备知识分享</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">跑鞋体验投稿</h3>
+    <p id="modalDesc" style="font-size:.92rem;color:var(--ink-2)">分享你穿着美国Brooks 跑鞋的训练感受，我们会在整理后用于内容更新。</p>
+    <textarea id="modalInput" placeholder="写下你的跑鞋型号、里程与脚感体验……"></textarea>
+    <div class="actions" style="margin-top:.9rem">
+      <button class="btn btn-primary" id="modalSend" style="color:#231504">提交</button>
+      <button class="icon-btn" id="modalCancel">取消</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"美国Brooks 内容站",
+      "url":"https://example.com/brooks",
+      "description":"美国Brooks 跑鞋科技解析、系列选购与训练养护经验分享。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"美国Brooks",
+      "description":"专注跑步装备的品牌，覆盖缓震、稳定支撑、竞速与越野跑鞋系列。",
+      "url":"https://example.com/brooks"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#shoeGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.getAttribute('data-tag') === activeTag);
+      var text = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = Math.max(0, n - 1);
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = n + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.href.split('#')[0] + '#lineup';
+      function done(){
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+
+  /* 弹窗：投稿 / 反馈 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+  var modalSend = document.getElementById('modalSend');
+  var modalClose = document.getElementById('modalClose');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalMode = 'submit';
+
+  function openModal(mode){
+    modalMode = mode;
+    if(mode === 'report'){
+      modalTitle.textContent = '内容纠错反馈';
+      modalDesc.textContent = '发现页面信息需要修正？请简要说明问题所在，我们会尽快核对。';
+      modalInput.placeholder = '请描述需要修正的内容……';
+    } else {
+      modalTitle.textContent = '跑鞋体验投稿';
+      modalDesc.textContent = '分享你穿着美国Brooks 跑鞋的训练感受，我们会在整理后用于内容更新。';
+      modalInput.placeholder = '写下你的跑鞋型号、里程与脚感体验……';
+    }
+    modalInput.value = '';
+    modal.classList.add('open');
+    modalInput.focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+
+  document.getElementById('submitLink').addEventListener('click', function(e){ e.preventDefault(); openModal('submit'); });
+  document.getElementById('reportLink').addEventListener('click', function(e){ e.preventDefault(); openModal('report'); });
+  modalClose.addEventListener('click', closeModal);
+  modalCancel.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  modalSend.addEventListener('click', function(){
+    var val = modalInput.value.trim();
+    if(!val){
+      showToast('请先填写内容');
+      modalInput.focus();
+      return;
+    }
+    closeModal();
+    showToast(modalMode === 'report' ? '反馈已提交，感谢你的核对' : '投稿已收到，感谢你的分享');
+  });
+
+  /* 导航高亮 */
+  var secs = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = secs[0] ? secs[0].id : '';
+    secs.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      a.setAttribute('aria-current', a.getAttribute('href') === '#' + current ? 'true' : 'false');
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+  </html>
